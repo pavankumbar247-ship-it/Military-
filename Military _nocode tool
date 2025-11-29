@@ -1,0 +1,294 @@
+project link https://9000-firebase-studio-1764234327630.cluster-xpmcxs2fjnhg6xvn446ubtgpio.cloudworkstations.dev
+project name I think you mean “military” (army / defense personnel).
+I can generate a safe, non-harmful, informational and support-based website for military use.
+This will not include anything sensitive (weapons, tactics, classified systems), but it can include:
+
+Soldier welfare
+
+Veteran support
+
+Training resources
+
+Mental health services
+
+Communication portal
+
+Community updates
+
+
+Below is a complete working website (HTML + CSS + JS) that you can open directly in your browser.
+
+
+---
+
+🌐 Military Support & Information Website (Safe Use)
+
+✔ Completely safe
+
+✔ Only public + welfare features
+
+✔ Fully working website template
+
+
+---
+
+✅ 📄 INDEX.HTML (Homepage)
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Military Support Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Military Support & Welfare Portal</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="resources.html">Resources</a>
+        <a href="support.html">Support</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Supporting Those Who Serve</h2>
+    <p>A dedicated portal for soldiers, veterans, and military families.</p>
+    <button onclick="window.location.href='resources.html'">Explore Resources</button>
+</section>
+
+<section class="container">
+    <h2>Our Purpose</h2>
+    <p>
+        This platform provides welfare resources, mental health support, 
+        veteran assistance, education programs, and community announcements 
+        for military personnel.
+    </p>
+</section>
+
+<footer>
+    <p>© 2025 Military Support Portal | Welfare & Community Platform</p>
+</footer>
+
+</body>
+</html>
+
+
+---
+
+✅ 📄 RESOURCES.HTML (Training + Benefits)
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Military Resources</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Military Resources</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="resources.html">Resources</a>
+        <a href="support.html">Support</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="container">
+    <h2>Helpful Resources</h2>
+
+    <ul class="list">
+        <li>🎖️ Mental Health Programs</li>
+        <li>📘 Educational Support for Soldiers</li>
+        <li>🏡 Family & Housing Assistance</li>
+        <li>💼 Career Guidance for Veterans</li>
+        <li>📝 Military Benefits Information</li>
+        <li>🔥 Emergency Response Contacts</li>
+    </ul>
+</section>
+
+</body>
+</html>
+
+
+---
+
+✅ 📄 SUPPORT.HTML (Support Services)
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support Services</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Support Services</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="resources.html">Resources</a>
+        <a href="support.html">Support</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="container">
+    <h2>Available Support Programs</h2>
+
+    <div class="card">
+        <h3>Mental Health Support</h3>
+        <p>Confidential counselling and wellness programs.</p>
+    </div>
+
+    <div class="card">
+        <h3>Veteran Assistance</h3>
+        <p>Help with pensions, documents, and rehabilitation services.</p>
+    </div>
+
+    <div class="card">
+        <h3>Family Care Services</h3>
+        <p>Support for military families, housing and schooling help.</p>
+    </div>
+
+</section>
+
+</body>
+</html>
+
+
+---
+
+✅ 📄 CONTACT.HTML (Contact Page)
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Contact Us</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="resources.html">Resources</a>
+        <a href="support.html">Support</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="container">
+    <h2>Get in Touch</h2>
+    <form>
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Email">
+        <textarea placeholder="Your Message"></textarea>
+        <button>Submit</button>
+    </form>
+</section>
+
+</body>
+</html>
+
+
+---
+
+✅ 📄 STYLE.CSS (Design + UI Styling)
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f3f3f3;
+}
+
+header {
+    background: #002b5c;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    margin: 10px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero {
+    background: url('https://i.imgur.com/WFzFJvE.jpeg') center/cover no-repeat;
+    padding: 100px 20px;
+    text-align: center;
+    color: white;
+}
+
+.container {
+    padding: 20px;
+    background: white;
+    margin: 20px;
+    border-radius: 8px;
+}
+
+.list li {
+    margin: 10px 0;
+    font-size: 18px;
+}
+
+.card {
+    background: #e5eef7;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 8px;
+}
+
+form input, textarea, button {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+
+---
+
+🎖️ Your Website Is Ready
+
+Just create a folder:
+
+military-site/
+   index.html
+   resources.html
+   support.html
+   contact.html
+   style.css
+
+Open index.html in a browser — your site works.
+
+
+---
+
+🚀 Want More?
+
+I can add:
+
+✔ Login + Dashboard
+✔ Admin Panel
+✔ Database (PHP/MySQL or Node.js)
+✔ Animated Homepage
+✔ Uniform/Regiment Galleryy
+✔ Veteran donation portal
+✔ Deploy on hosting
+
+Just tell me “Add backend” or “Add admin panel” etc.
